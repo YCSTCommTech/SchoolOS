@@ -15,6 +15,7 @@ insert into people (id, role, name, email, grade, program) values
 update people set auth_user = id;
 update people set counselor_id = '00000000-0000-0000-0000-000000000020', iv_teacher_id = '00000000-0000-0000-0000-000000000011' where role = 'student';
 update people set room = 'C118' where role = 'kiosk';
+update people set student_number = '28104' where email = 'maya@s';
 insert into classes (id, name, teacher_id, periods, lunch, room) values
  ('00000000-0000-0000-0000-0000000000c1','Comm Tech','00000000-0000-0000-0000-000000000010','{2,3}','B','C118'),
  ('00000000-0000-0000-0000-0000000000c2','Carpentry','00000000-0000-0000-0000-000000000011','{2,3}','A','D102');
@@ -83,6 +84,8 @@ select check_('counselor calls a student down', (select via from write_pass('000
 select as_user('00000000-0000-0000-0000-000000000060');
 select check_('kiosk rejects student not in this room', raises('select * from kiosk_lookup(''leo@s'')') like '%not_in_room%');
 select check_('kiosk finds Maya', (select first_name from kiosk_lookup('MAYA@s ')) = 'Maya');
+select check_('kiosk finds Maya by student ID', (select first_name from kiosk_lookup(' 28104')) = 'Maya');
+select check_('kiosk rejects unknown ID', raises('select * from kiosk_lookup(''28999'')') like '%not_in_room%');
 select check_('kiosk restroom auto-starts', (select status from kiosk_request('maya@s','Restroom')) = 'active');
 select kiosk_end('maya@s');
 select check_('kiosk sees only itself', (select count(*) from people) = 1);

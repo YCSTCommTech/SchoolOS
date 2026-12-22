@@ -1,6 +1,8 @@
 import type { DB, Person } from './types'
 import { addDays, isSchoolDay, today, weekday } from '../lib/time'
 
+const gradYear = (grade: number) => { const d = today(), y = +d.slice(0, 4) + (+d.slice(5, 7) >= 7 ? 1 : 0); return y + (12 - grade) }
+
 // Invented sample people for preview mode. None of them are real.
 
 const at = (day: string, hhmm: string) => {
@@ -18,7 +20,8 @@ export function seed(): DB {
   let wed = d; while (weekday(wed) !== 3) wed = addDays(wed, 1)
   if (wed === d) wed = addDays(d, 7)
   const s = (id: string, name: string, grade: number, program: string, c: string, iv: string): Person =>
-    ({ id, role: 'student', name, email: name.toLowerCase().replace(/ /g, '.') + '@ytech.example', grade, program, counselor_id: c, iv_teacher_id: iv, lang: 'en', active: true })
+    ({ id, role: 'student', name, email: name.toLowerCase().replace(/ /g, '.') + '@ytech.example', grade, program, counselor_id: c, iv_teacher_id: iv, lang: 'en', active: true,
+       student_number: String(gradYear(grade) % 100) + String(100 + ((id.charCodeAt(0) * 37 + id.length * 101 + id.charCodeAt(1) * 7) % 900)) })
   const staff = (id: string, role: Person['role'], name: string, email: string, program?: string, title?: string): Person =>
     ({ id, role, name, email: email + '@ytech.example', program, title, lang: 'en', active: true })
 

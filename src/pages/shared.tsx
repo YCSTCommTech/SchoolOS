@@ -208,7 +208,7 @@ export const StudentSelect = ({ id, name, pool }: { id: string; name: string; po
 // ----- account pages -------------------------------------------------------------------------------
 export function Settings() {
   const m = api.me()!
-  return <><Head title={t('Settings')} sub={m.email} />
+  return <><Head title={t('Settings')} sub={m.student_number ? `${m.email}, ${t('ID {n}', { n: m.student_number })}` : m.email} />
     <Cols><Section title={t('Language')}><ul className="list">{(['en', 'es'] as const).map(l => <li key={l}><label className="check"><input type="radio" name="lang" checked={m.lang === l} onChange={() => api.setMyLang(l)} /> {l === 'en' ? 'English' : 'Español'}</label></li>)}</ul>
       <p className="small soft" style={{ marginTop: 8 }}>{t('Posts and messages stay in the language they were written in.')}</p></Section>
       <Section title={t('Notifications')}><ComingSoon what="A once-a-day summary email, muting a class or group, and quiet hours at night." />

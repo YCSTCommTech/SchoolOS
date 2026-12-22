@@ -88,7 +88,7 @@ function Board() {
 function StudentCard({ sid, close }: { sid: string; close: () => void }) {
   const toast = useToast(), s = api.person(sid)!, k = api.checkinOf(sid), mine = api.classesTaught(ME().id).map(c => c.id)
   const skills = db().skills.filter(x => x.program === ME().program && x.program === s.program), signed = db().skill_signoffs.filter(x => x.student_id === sid).map(x => x.skill_id)
-  return <Dialog title={s.name} sub={t('Grade {g}, {n} passes counted today', { g: s.grade!, n: api.usedToday(sid) })} onClose={close}>
+  return <Dialog title={s.name} sub={`${t('ID {n}', { n: s.student_number ?? '' })}. ${t('Grade {g}, {n} passes counted today', { g: s.grade!, n: api.usedToday(sid) })}`} onClose={close}>
     <p style={{ marginBottom: 12 }}>{k ? <><b>{t('Working on:')}</b> <span className="user-text">{k.working_on}</span><br /><b>{t('Next step:')}</b> <span className="user-text">{k.next_step}</span></> : t('No check-in yet today.')}</p>
     <h3 style={{ marginBottom: 6 }}>{t('Work in your classes')}</h3><List empty={t('No schoolwork yet.')} items={db().assignments.filter(a => mine.includes(a.class_id)).map(a => <li key={a.id}><div className="grow">{a.title}</div><StatusTag status={api.sub(a.id, sid).status} late={api.isLate(a.id, sid)} /></li>)} />
     {skills.length > 0 && <><h3 style={{ margin: '18px 0 6px' }}>{t('Skills')}</h3><ul className="list">{skills.map(x => <li key={x.id}><label className="check"><input type="checkbox" checked={signed.includes(x.id)} onChange={e => { api.signOff(x.id, sid, e.target.checked); toast(e.target.checked ? t('Skill signed off') : t('Sign-off removed')) }} /> {x.name}</label></li>)}</ul></>}

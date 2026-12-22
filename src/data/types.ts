@@ -12,6 +12,8 @@ export type Time = string // ISO timestamp
 export interface Person {
   id: Id; role: Role; name: string; email: string; grade?: number; program?: string; title?: string
   counselor_id?: Id; iv_teacher_id?: Id; room?: string; lang: Lang; active: boolean
+  /** Student ID: graduating year (2 digits) + 3 digits, e.g. 30371 */
+  student_number?: string
 }
 export interface Class { id: Id; name: string; teacher_id: Id; periods: string[]; lunch?: 'A' | 'B' | 'C' | 'D'; room: string }
 export interface Enrollment { class_id: Id; student_id: Id }

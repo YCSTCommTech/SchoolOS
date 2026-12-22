@@ -681,4 +681,10 @@ export const ES: Record<string, string> = {
   "Students sign in with their email to ask for a pass or check back in.": "Los estudiantes entran con su correo para pedir un pase o registrar su regreso.",
   "Blocked": "Bloqueado",
   "Verified": "Verificado",
+  "Student ID or school email": "ID de estudiante o correo escolar",
+  "Type or scan your student ID. You don’t need a password.": "Escribe o escanea tu ID de estudiante. No necesitas contraseña.",
+  "A 4-digit PIN, so no one can sign in as someone else.": "Un PIN de 4 dígitos, para que nadie pueda entrar como otra persona.",
+  "ID {n}": "ID {n}",
+  "Search by name, email, ID, or program": "Buscar por nombre, correo, ID o programa",
+  "That ID or email isn’t on this class’s list right now. Check it or ask your teacher.": "Ese ID o correo no está en la lista de esta clase ahora. Revísalo o pregunta a tu maestro.",
 }

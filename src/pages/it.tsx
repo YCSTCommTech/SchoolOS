@@ -26,13 +26,13 @@ function Overview() {
 
 function Accounts() {
   const toast = useToast(), [q, setQ] = useState(''), [r, setR] = useState<Role | ''>(''), m = api.me()!
-  const list = db().people.filter(p => (!r || p.role === r) && `${p.name} ${p.email} ${p.program ?? ''}`.toLowerCase().includes(q.toLowerCase()))
+  const list = db().people.filter(p => (!r || p.role === r) && `${p.name} ${p.email} ${p.program ?? ''} ${p.student_number ?? ''}`.toLowerCase().includes(q.toLowerCase()))
   return <><Head title={t('Accounts')} sub={t('Suspending an account signs the person out right away.')} />
     <ComingSoon what="Accounts will be created and updated automatically from Skyward every night." />
-    <div className="row" style={{ margin: '14px 0' }}><input type="search" value={q} onChange={e => setQ(e.target.value)} aria-label={t('Search accounts')} placeholder={t('Search by name, email, or program')} style={{ flex: '1 1 240px', width: 'auto' }} />
+    <div className="row" style={{ margin: '14px 0' }}><input type="search" value={q} onChange={e => setQ(e.target.value)} aria-label={t('Search accounts')} placeholder={t('Search by name, email, ID, or program')} style={{ flex: '1 1 240px', width: 'auto' }} />
       <select value={r} onChange={e => setR(e.target.value as Role)} aria-label={t('Role')} style={{ width: 'auto' }}><option value="">{t('All')}</option>{ROLES.map(x => <option key={x} value={x}>{roleName(x)}</option>)}</select></div>
     {list.length ? <div className="tw"><table><thead><tr><th>{t('Name')}</th><th>{t('Role')}</th><th>{t('Program or title')}</th><th>{t('Status')}</th><th><span className="sr">{t('Action')}</span></th></tr></thead>
-      <tbody>{list.map(p => <tr key={p.id}><th scope="row">{p.name}<div className="small soft normal">{p.email}</div></th><td>{roleName(p.role)}{p.grade ? `, ${t('grade {g}', { g: p.grade })}` : ''}</td><td>{p.program ?? (p.title ? t(p.title) : p.room ? t('Room {room}', { room: p.room }) : '')}</td>
+      <tbody>{list.map(p => <tr key={p.id}><th scope="row">{p.name}<div className="small soft normal">{p.email}{p.student_number && <> · {t('ID {n}', { n: p.student_number })}</>}</div></th><td>{roleName(p.role)}{p.grade ? `, ${t('grade {g}', { g: p.grade })}` : ''}</td><td>{p.program ?? (p.title ? t(p.title) : p.room ? t('Room {room}', { room: p.room }) : '')}</td>
         <td><Tag kind={p.active ? 'ok' : 'bad'}>{p.active ? t('Active') : t('Suspended')}</Tag></td>
         <td>{p.id === m.id ? <span className="soft">{t('You')}</span> : <Btn onClick={() => { api.setActive(p.id, !p.active); toast(p.active ? t('{name} suspended', { name: p.name }) : t('{name} reactivated', { name: p.name })) }}>{p.active ? t('Suspend') : t('Reactivate')}</Btn>}</td></tr>)}</tbody></table></div>
       : <p className="empty">{t('No accounts match. Try a shorter name or choose All.')}</p>}</>

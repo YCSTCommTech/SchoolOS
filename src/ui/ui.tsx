@@ -79,7 +79,7 @@ export function errorText(x: unknown, staff = false): string {
     apart: ['That pass isn’t available right now. Talk to your teacher.', 'A student this person is kept apart from is out now.'],
     not_in_class: ['You can ask for a pass during class.', 'You can ask for a pass during class.'],
     no_class_now: ['This student has no class scheduled right now.', 'This student has no class scheduled right now.'],
-    not_in_room: ['That email isn’t on this class’s list right now. Check the spelling or ask your teacher.', ''],
+    not_in_room: ['That ID or email isn’t on this class’s list right now. Check it or ask your teacher.', ''],
     own_homeroom: ['That’s already your Intervisory teacher.', ''],
     already_asked: ['You already have an Intervisory pass for that day.', ''],
     full_act: ['This activity is full or closed.', ''],

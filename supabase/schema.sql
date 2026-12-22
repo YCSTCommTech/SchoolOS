@@ -30,6 +30,7 @@ create table people (
   lang text not null default 'en' check (lang in ('en','es')),
   active boolean not null default true,
   sis_id text unique,                        -- Skyward OneRoster sourcedId
+  student_number text unique check (student_number ~ '^[0-9]{5}$'), -- York Tech student ID: graduating year (2 digits) + 3 digits, e.g. 30371
   created_at timestamptz not null default now()
 );
 
@@ -217,14 +218,15 @@ create function purge_old_passes() returns int language sql security definer set
   select count(*)::int from d $$;
 
 -- ---------- door kiosk -----------------------------------------------
--- A kiosk signs in as its own account tied to one room. A student types only their school email.
+-- A kiosk signs in as its own account tied to one room. A student types (or scans) their student ID,
+-- or types their school email.
 create function kiosk_lookup(student_email text) returns table (student_id uuid, first_name text, open_pass passes)
 language plpgsql security definer set search_path = public as $$
 declare k people; s people; t uuid;
 begin
   select * into k from people where id = me() and role = 'kiosk';
   if k.id is null then raise exception 'Not a kiosk'; end if;
-  select * into s from people where lower(email) = lower(trim(student_email)) and role = 'student' and active;
+  select * into s from people where (lower(email) = lower(trim(student_email)) or student_number = trim(student_email)) and role = 'student' and active;
   t := current_teacher(s.id);
   if s.id is null or t is null or not exists (select 1 from room_settings rs where rs.teacher_id = t and rs.kiosk_on)
      or (select room from classes where teacher_id = t limit 1) is distinct from k.room then

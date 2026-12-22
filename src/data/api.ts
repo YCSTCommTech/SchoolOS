@@ -107,9 +107,11 @@ export function visiblePasses() {
 }
 
 // ----- kiosk (the student types only their email) ----------------------
+/** The kiosk takes a student ID (typed or scanned) or a school email */
 export function kioskLookup(email: string) {
   const k = me(); if (k?.role !== 'kiosk') throw new ApiError('not_allowed')
-  const s = students().find(p => p.email.toLowerCase() === email.trim().toLowerCase())
+  const key = email.trim().toLowerCase()
+  const s = students().find(p => p.email.toLowerCase() === key || p.student_number === key)
   const t = s && currentTeacher(s.id)
   if (!s || !t || roomOf(t) !== k.room || !roomSettings(t).kiosk_on) throw new ApiError('not_in_room')
   return { student: s, teacher: t, pass: openPass(s.id) }
