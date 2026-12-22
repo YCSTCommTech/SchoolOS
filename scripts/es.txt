@@ -1,0 +1,683 @@
+This account is suspended|Esta cuenta está suspendida
+Contact the school IT office to get back in.|Comuníquese con la oficina de informática de la escuela para volver a entrar.
+{name} schedule|Horario: {name}
+Main|Principal
+Sign out|Cerrar sesión
+All passes are on hold. No one can start a new pass until an administrator ends the hold.|Todos los pases están en pausa. Nadie puede iniciar un pase hasta que un administrador termine la pausa.
+Sign in|Iniciar sesión
+Preview with sample people|Vista previa con personas de muestra
+Everyone here is invented. Changes stay in this browser.|Todas estas personas son inventadas. Los cambios se quedan en este navegador.
+Preview mode|Vista previa
+Invented people. Not connected to Supabase yet.|Personas inventadas. Aún no está conectado a Supabase.
+Skip 5 minutes|Avanzar 5 minutos
+School day, 10:00 AM|Día escolar, 10:00 AM
+Go to class time|Ir a hora de clase
+Wednesday, 2:20 PM|Miércoles, 2:20 PM
+Go to Intervisory|Ir a Intervisory
+Real time|Hora real
+Switch person|Cambiar de persona
+Reset all sample data in this browser?|¿Restablecer todos los datos de muestra en este navegador?
+Sample data reset|Datos de muestra restablecidos
+Reset|Restablecer
+Sign in with your school Microsoft account. IT needs to register SchoolOS with Microsoft first.|Iniciar sesión con su cuenta escolar de Microsoft. Primero, informática debe registrar SchoolOS con Microsoft.
+Families will sign in with a link sent to their email.|Las familias iniciarán sesión con un enlace enviado a su correo.
+Settings|Ajustes
+Your data|Sus datos
+{n} student|{n} estudiante
+{n} students|{n} estudiantes
+School overview|Resumen de la escuela
+Pass hold ended|Pausa de pases terminada
+Hold all passes?|¿Pausar todos los pases?
+No one can start a new pass until you end the hold. Students who are already out keep their pass and stay on the Who’s out list.|Nadie podrá iniciar un pase hasta que termine la pausa. Quienes ya están fuera conservan su pase y siguen en la lista de quién está fuera.
+All passes are on hold|Todos los pases están en pausa
+End the pass hold|Terminar la pausa
+Hold all passes|Pausar todos los pases
+out of class now|fuera de clase ahora
+passes today|pases hoy
+waiting for approval|esperan aprobación
+Out the longest|Más tiempo fuera
+See everyone who’s out|Ver a todos los que están fuera
+Every student is in class.|Todos los estudiantes están en clase.
+Latest announcement|Último anuncio
+{place}, from {name}|{place}, desde {name}
+Pass ended|Pase terminado
+End pass|Terminar pase
+Who’s out|Quién está fuera
+{n} out of class at {time}. Print this list as a paper backup. Outside the restroom, offices, and counselors, the clock stops at 30:00, but students stay listed until they’re back.|{n} fuera de clase a las {time}. Imprima esta lista como respaldo en papel. Salvo en el baño, las oficinas y los consejeros, el reloj se detiene a los 30:00, pero los estudiantes siguen en la lista hasta que regresen.
+Print list|Imprimir lista
+Student|Estudiante
+Grade|Grado
+Going to|Va a
+From|Desde
+Left|Salió
+Time out|Tiempo fuera
+Action|Acción
+No one is out on a regular pass.|Nadie está fuera con un pase regular.
+Intervisory, {day} at 2:20 PM|Intervisory, {day}, 2:20 PM
+Room|Salón
+Status|Estado
+No approved Intervisory passes yet.|Aún no hay pases de Intervisory aprobados.
+Pass history|Historial de pases
+When each pass was made and ended, and how long the student was out. Restroom records are deleted after {n} days.|Cuándo se hizo y terminó cada pase, y cuánto tiempo estuvo fuera el estudiante. Los registros del baño se eliminan después de {n} días.
+Destination|Destino
+All places|Todos los lugares
+Download CSV|Descargar CSV
+Passes|Pases
+Made on|Hecho en
+Made|Hecho
+Ended|Terminó
+Still out|Sigue fuera
+maximum|máximo
+No passes match.|Ningún pase coincide.
+Totals by student|Totales por estudiante
+Program|Programa
+Minutes out|Minutos fuera
+Pass rules|Reglas de pases
+Changes apply to the whole school right away.|Los cambios se aplican de inmediato a toda la escuela.
+Limits saved|Límites guardados
+Limits|Límites
+Passes per student each day|Pases por estudiante al día
+Nurse visits never count toward this.|Las visitas a la enfermería nunca cuentan.
+Most students allowed at once|Máximo de estudiantes a la vez
+Delete restroom records after this many days|Eliminar los registros del baño después de estos días
+Save limits|Guardar límites
+Keep apart|Mantener separados
+These students can’t be out at the same time. Students are never told why a pass is unavailable.|Estos estudiantes no pueden estar fuera al mismo tiempo. Nunca se les dice por qué un pase no está disponible.
+No students are being kept apart.|No hay estudiantes separados.
+{a} and {b}|{a} y {b}
+Pair removed|Pareja eliminada
+Remove|Quitar
+Choose two different students.|Elija dos estudiantes distintos.
+Pair added|Pareja añadida
+First student|Primer estudiante
+Second student|Segundo estudiante
+Add pair|Añadir pareja
+Bell schedule|Horario de timbres
+Wednesdays use Spartan Intervisory and other days use Regular, unless you change a day here.|Los miércoles usan Spartan Intervisory y los demás días Regular, salvo que cambie un día aquí.
+Period|Período
+Starts|Empieza
+Ends|Termina
+{x} Lunch|Almuerzo {x}
+Schedule saved|Horario guardado
+Change a day|Cambiar un día
+Date|Fecha
+Schedule|Horario
+That’s a weekend.|Ese día es fin de semana.
+Use this schedule|Usar este horario
+Changed days|Días cambiados
+No days have been changed.|No se ha cambiado ningún día.
+Schedule changed back|Horario restablecido
+{n} Intervisory pass won’t be used that day.|{n} pase de Intervisory no se usará ese día.
+{n} Intervisory passes won’t be used that day.|{n} pases de Intervisory no se usarán ese día.
+Overview|Resumen
+Groups|Grupos
+After school|Después de clases
+Announcements|Anuncios
+Out on a pass|Fuera con pase
+Pass started. {name} can see it.|Pase iniciado. {name} puede verlo.
+Call down now|Llamar ahora
+Set a time|Fijar hora
+Time saved|Hora guardada
+Time|Hora
+Grade {g}, {program}|Grado {g}, {program}
+Change time|Cambiar hora
+Appointment marked done|Cita terminada
+Mark done|Marcar como terminada
+Today’s appointments|Citas de hoy
+No appointments today.|No hay citas hoy.
+Asked to meet|Pidieron una cita
+No one is waiting for an appointment.|Nadie espera una cita.
+On a pass to you|Con pase hacia usted
+No students are on a pass to you.|Ningún estudiante tiene pase hacia usted.
+From {name}|Desde {name}
+Send back|Enviar de regreso
+My students|Mis estudiantes
+Select a student to see their classes and work, or call them down with a pass.|Elija un estudiante para ver sus clases y tareas, o llámelo con un pase.
+Where|Dónde
+Late work|Tareas atrasadas
+Classes|Clases
+No classes yet.|Aún no hay clases.
+{teacher}, room {room}|{teacher}, salón {room}
+Schoolwork|Tareas
+No schoolwork yet.|Aún no hay tareas.
+due {day}|para el {day}
+In class|En clase
+None|Ninguna
+Appointments|Citas
+Only you and the student can see why they asked to meet.|Solo usted y el estudiante ven el motivo de la cita.
+Scheduled|Programada
+Nothing is scheduled.|No hay nada programado.
+{n} student on your list|{n} estudiante en su lista
+{n} students on your list|{n} estudiantes en su lista
+{n} late|{n} atrasadas
+Save time|Guardar hora
+Close|Cerrar
+Today|Hoy
+Nothing yet.|Aún no hay nada.
+System|Sistema
+System overview|Resumen del sistema
+Preview mode uses invented accounts. No real student data is connected.|La vista previa usa cuentas inventadas. No hay datos reales de estudiantes.
+Connections|Conexiones
+Recent activity|Actividad reciente
+Needs a decision|Necesita una decisión
+Nothing needs a decision.|Nada necesita una decisión.
+Review|Revisar
+Accounts|Cuentas
+Suspending an account signs the person out right away.|Suspender una cuenta cierra la sesión de la persona de inmediato.
+Search accounts|Buscar cuentas
+Search by name, email, or program|Buscar por nombre, correo o programa
+Role|Función
+All|Todos
+Name|Nombre
+Program or title|Programa o cargo
+grade {g}|grado {g}
+Room {room}|Salón {room}
+Active|Activa
+Suspended|Suspendida
+You|Usted
+{name} suspended|{name}: cuenta suspendida
+{name} reactivated|{name}: cuenta reactivada
+Suspend|Suspender
+Reactivate|Reactivar
+No accounts match. Try a shorter name or choose All.|Ninguna cuenta coincide. Pruebe un nombre más corto o elija Todos.
+Guardian links|Vínculos familiares
+Links come from the school’s official records. Families can’t add a child themselves.|Los vínculos vienen de los registros oficiales de la escuela. Las familias no pueden añadir a un hijo por su cuenta.
+Guardian|Tutor
+Access verified|Acceso verificado
+Restore access|Restaurar acceso
+Verify|Verificar
+Access blocked|Acceso bloqueado
+Block|Bloquear
+Skyward|Skyward
+How SchoolOS and Skyward Qmlativ share data, through Skyward’s OneRoster connection.|Cómo comparten datos SchoolOS y Skyward Qmlativ, mediante la conexión OneRoster de Skyward.
+Information|Información
+Where it goes|A dónde va
+Permissions|Permisos
+What each role can see or do. The database enforces these rules, not just the pages.|Lo que cada función puede ver o hacer. La base de datos aplica estas reglas, no solo las páginas.
+Area|Área
+Activity log|Registro de actividad
+Actions taken in SchoolOS, newest first.|Acciones en SchoolOS, las más recientes primero.
+{n} guardian link to verify|{n} vínculo familiar por verificar
+{n} guardian links to verify|{n} vínculos familiares por verificar
+{n} suspended account|{n} cuenta suspendida
+{n} suspended accounts|{n} cuentas suspendidas
+Accounts will be created and updated automatically from Skyward every night.|Las cuentas se crearán y actualizarán automáticamente desde Skyward cada noche.
+The Skyward sync. It needs Skyward’s OneRoster license and a SchoolOS integration key from IT.|La sincronización con Skyward. Necesita la licencia OneRoster de Skyward y una clave de integración de informática.
+Skyward student records|Registros estudiantiles de Skyward
+Rosters, schedules, and guardians from Skyward Qmlativ|Listas, horarios y tutores desde Skyward Qmlativ
+School sign-in|Acceso escolar
+Students and staff sign in with their Microsoft school account|Estudiantes y personal entran con su cuenta escolar de Microsoft
+Family sign-in|Acceso familiar
+A sign-in link by email, only after a guardian is verified|Un enlace por correo, solo después de verificar al tutor
+Email and phone notifications|Avisos por correo y teléfono
+Daily summaries and urgent alerts|Resúmenes diarios y alertas urgentes
+Teacher|Maestro
+Counselor|Consejero
+Administrator|Administrador
+IT|Informática
+Parent or guardian|Padre, madre o tutor
+Done|Lista
+No class in this room right now|No hay clase en este salón ahora
+The kiosk opens when the next class starts.|El quiosco abre cuando empiece la próxima clase.
+This kiosk is off|Este quiosco está apagado
+Ask your teacher for a pass.|Pide un pase a tu maestro.
+Sign in for a pass|Entra para pedir un pase
+Use your school email. You don’t need a password.|Usa tu correo escolar. No necesitas contraseña.
+School email|Correo escolar
+Welcome back, {name}|Hola de nuevo, {name}
+Welcome back|Bienvenido de vuelta
+Your pass has ended.|Tu pase ha terminado.
+I’m back in class|Ya regresé a clase
+Waiting for your teacher|Esperando a tu maestro
+{place}. Stay in class until it’s approved.|{place}. Quédate en clase hasta que lo aprueben.
+Request canceled|Solicitud cancelada
+You can ask again any time.|Puedes pedir otro cuando quieras.
+Cancel request|Cancelar solicitud
+Where are you going, {name}?|¿A dónde vas, {name}?
+Choose one.|Elige uno.
+You’re set|Listo
+Request sent|Solicitud enviada
+{place}. Your pass has started. Sign in here when you’re back.|{place}. Tu pase ha empezado. Entra aquí cuando regreses.
+Stay in class until your teacher approves it.|Quédate en clase hasta que tu maestro lo apruebe.
+Intervisory|Intervisory
+For staff: sign the kiosk out|Para el personal: cerrar la sesión del quiosco
+Staff sign-out|Salida del personal
+Scan your student ID card or enter a 4-digit PIN instead of typing your email.|Escanea tu credencial o escribe un PIN de 4 dígitos en lugar de tu correo.
+Child|Estudiante
+No children linked|No hay estudiantes vinculados
+Call the school office to review your access.|Llame a la oficina de la escuela para revisar su acceso.
+Needs attention|Necesita atención
+See all schoolwork|Ver todas las tareas
+Nothing is late or due tomorrow.|No hay nada atrasado ni para mañana.
+From the school|De la escuela
+Checked in today|Se registró hoy
+No check-in yet today|Aún no se ha registrado hoy
+Today’s classes|Clases de hoy
+Official grades stay in Schoology.|Las calificaciones oficiales están en Schoology.
+No after-school activities yet.|Aún no hay actividades después de clases.
+Messages|Mensajes
+Home|Inicio
+{x} Lunch, {a} to {b}|Almuerzo {x}, {a} a {b}
+Now|Ahora
+No school today.|Hoy no hay clases.
+Urgent|Urgente
+Choose who sees each one.|Elija quién ve cada uno.
+Announcement posted|Anuncio publicado
+New announcement|Nuevo anuncio
+No announcements yet.|Aún no hay anuncios.
+Group messages|Mensajes de grupo
+Choose at least one group.|Elija al menos un grupo.
+Add a Spanish version (optional)|Añadir una versión en español (opcional)
+Who sees it|Quién lo ve
+Mark as urgent|Marcar como urgente
+Posted|Publicado
+Share with your class|Comparte con tu clase
+Post|Publicar
+Post deleted|Publicación eliminada
+Delete|Eliminar
+New assignment:|Nueva tarea:
+Comment deleted|Comentario eliminado
+Comment added|Comentario añadido
+Class comment|Comentario para la clase
+Add a class comment|Añade un comentario para la clase
+Comment|Comentar
+Your teacher has turned off class comments.|Tu maestro desactivó los comentarios.
+Nothing posted yet.|Aún no hay publicaciones.
+Teacher feedback|Comentario del maestro
+Turned in {when}. Keep this as your receipt.|Entregada: {when}. Guarda esto como comprobante.
+Turned in|Entregado
+Saved|Guardado
+Choose Submitted to turn it in. Your teacher marks it Done.|Elige Entregada para entregarla. Tu maestro la marca como Lista.
+{cls}, due {day}|{cls}, para el {day}
+Conversation with {a} about {b}|Conversación con {a} sobre {b}
+No messages yet. Write the first one below.|Aún no hay mensajes. Escriba el primero abajo.
+Message sent|Mensaje enviado
+Write a message|Escriba un mensaje
+Send message|Enviar mensaje
+{name}’s students|Estudiantes de {name}
+Class of {y}|Clase de {y}
+Reach everyone in a group at once. Class, counselor, and program groups stay up to date from school records.|Escriba a todo un grupo a la vez. Los grupos por clase, consejero y programa se actualizan con los registros de la escuela.
+Group created|Grupo creado
+New group|Nuevo grupo
+No groups yet.|Aún no hay grupos.
+All groups|Todos los grupos
+Group deleted|Grupo eliminado
+Delete group|Eliminar grupo
+Message everyone in this group|Escribir a todos en este grupo
+Also send to their parents|Enviar también a sus padres
+Send to group|Enviar al grupo
+Sent messages|Mensajes enviados
+No messages to this group yet.|Aún no hay mensajes para este grupo.
+Students|Estudiantes
+No students in this group.|No hay estudiantes en este grupo.
+Choose at least one student.|Elija al menos un estudiante.
+Full|Lleno
+Sign-ups closed|Inscripciones cerradas
+Join an activity here. The teacher in charge and your family can see what you join.|Únete a una actividad aquí. El maestro a cargo y tu familia pueden ver a qué te unes.
+Joined|Mis actividades
+You haven’t joined anything yet.|Aún no te has unido a nada.
+Left {name}|Saliste de {name}
+Leave|Salir
+Open to you|Disponibles para ti
+No other activities right now.|No hay otras actividades por ahora.
+Joined {name}|Te uniste a {name}
+Join|Unirme
+{a} of {b}|{a} de {b}
+Manage|Administrar
+View|Ver
+Run your activities: sign-ups, attendance, and messages.|Administre sus actividades: inscripciones, asistencia y mensajes.
+Activity created|Actividad creada
+New activity|Nueva actividad
+Yours|Las suyas
+You don’t run any activities yet.|Aún no dirige ninguna actividad.
+Other activities|Otras actividades
+Every activity, who runs it, and who’s staying.|Todas las actividades, quién las dirige y quién se queda.
+Nothing is scheduled today.|No hay nada programado hoy.
+All activities|Todas las actividades
+No activities yet.|Aún no hay actividades.
+Sign-ups are closed|Inscripciones cerradas
+Sign-ups are open|Inscripciones abiertas
+Close sign-ups|Cerrar inscripciones
+Open sign-ups|Abrir inscripciones
+Delete this activity?|¿Eliminar esta actividad?
+Its sign-ups, attendance, and messages are deleted too.|También se eliminan sus inscripciones, asistencia y mensajes.
+Activity deleted|Actividad eliminada
+Delete activity|Eliminar actividad
+No one has joined yet.|Nadie se ha inscrito aún.
+Attendance saved|Asistencia guardada
+Here today|Presente hoy
+Not marked|Sin marcar
+Student removed|Estudiante eliminado
+Student added|Estudiante añadido
+Add a student|Añadir un estudiante
+Add student|Añadir estudiante
+Message everyone who joined|Escribir a todos los inscritos
+No messages yet.|Aún no hay mensajes.
+Choose at least one day.|Elija al menos un día.
+The end time must be after the start time.|La hora de fin debe ser después de la de inicio.
+Days|Días
+Most students|Máximo de estudiantes
+Choose a student|Elija un estudiante
+Language|Idioma
+Posts and messages stay in the language they were written in.|Las publicaciones y los mensajes se quedan en el idioma en que se escribieron.
+Notifications|Avisos
+What SchoolOS keeps about you, who can see it, and when it’s deleted.|Lo que SchoolOS guarda sobre usted, quién puede verlo y cuándo se elimina.
+Our promises|Nuestras promesas
+Restroom pass records are deleted after {n} days.|Los registros de pases al baño se eliminan después de {n} días.
+Your passes|Sus pases
+No passes yet.|Aún no hay pases.
+Not approved|No aprobado
+Canceled|Cancelado
+Waiting|En espera
+Sent to {n} student|Enviado a {n} estudiante
+Sent to {n} students|Enviado a {n} estudiantes
+{n} spot left|Queda {n} lugar
+{n} spots left|Quedan {n} lugares
+Title|Título
+Message|Mensaje
+Title in Spanish|Título en español
+Message in Spanish|Mensaje en español
+Post announcement|Publicar anuncio
+Link or note for your teacher|Enlace o nota para tu maestro
+Your note saves on this device as you type.|Tu nota se guarda en este dispositivo mientras escribes.
+Attach files directly. For now, paste a link to your file.|Adjuntar archivos directamente. Por ahora, pega un enlace a tu archivo.
+Save|Guardar
+Group messages will also go out by email and phone notification.|Los mensajes de grupo también se enviarán por correo y aviso al teléfono.
+Group name|Nombre del grupo
+Students in the group can see its name.|Los estudiantes del grupo pueden ver su nombre.
+Create group|Crear grupo
+What happens there?|¿Qué se hace ahí?
+Create activity|Crear actividad
+A once-a-day summary email, muting a class or group, and quiet hours at night.|Un resumen diario por correo, silenciar una clase o grupo, y horas de silencio en la noche.
+Daily summary email|Resumen diario por correo
+Phone notifications|Avisos en el teléfono
+Quiet hours, 8 PM to 7 AM|Horas de silencio, de 8 PM a 7 AM
+Ask for a pass|Pedir un pase
+Your current teacher approves it.|Tu maestro actual lo aprueba.
+Approved. Your pass has started.|Aprobado. Tu pase ha empezado.
+Request sent to {name}|Solicitud enviada a {name}
+Do next|Qué sigue
+You’re caught up. Check your shop project for the next step.|Estás al día. Mira el próximo paso de tu proyecto de taller.
+Daily check-in|Registro diario
+Working on:|Trabajando en:
+Next step:|Próximo paso:
+Checked in at {time}|Registrado a las {time}
+Checked in|Registrado
+Check in|Registrarse
+Only your teacher reads this.|Solo tu maestro lee esto.
+Your day|Tu día
+All classes|Todas las clases
+Stream|Novedades
+Classwork|Trabajo de clase
+Nothing assigned yet.|Aún no hay tareas asignadas.
+You aren’t in any classes yet.|Aún no estás en ninguna clase.
+periods {a} to {b}|períodos {a} a {b}
+period {a}|período {a}
+Nothing due|Nada pendiente
+My work|Mis tareas
+Open an item to update it or turn it in. Official grades stay in Schoology.|Abre una tarea para actualizarla o entregarla. Las calificaciones oficiales están en Schoology.
+To do|Por hacer
+Nothing left to do.|No queda nada por hacer.
+Nothing turned in yet.|Aún no has entregado nada.
+Intervisory isn’t on the schedule that day, so this pass won’t be used.|Ese día no hay Intervisory, así que este pase no se usará.
+Waiting for {name} to approve it.|Esperando la aprobación de {name}.
+You’re checked in.|Ya estás registrado.
+Go to room {room} now. {name} checks you in.|Ve al salón {room} ahora. {name} registra tu llegada.
+Approved. Go to room {room} at 2:20 PM.|Aprobado. Ve al salón {room} a las 2:20 PM.
+Intervisory pass|Pase de Intervisory
+Intervisory pass canceled|Pase de Intervisory cancelado
+Cancel pass|Cancelar pase
+Ask for an Intervisory pass|Pedir un pase de Intervisory
+For {day} at 2:20 PM. The teacher you’re visiting approves it.|Para el {day}, 2:20 PM. Lo aprueba el maestro que visitas.
+Choose a teacher|Elige un maestro
+{a} of {b} used today. Nurse visits don’t count.|{a} de {b} usados hoy. Las visitas a la enfermería no cuentan.
+Visit another teacher on Wednesday at {time}. That teacher approves your pass.|Visita a otro maestro el miércoles a las {time}. Ese maestro aprueba tu pase.
+Earlier today|Más temprano hoy
+No passes yet today.|Aún no hay pases hoy.
+Asked at {time}|Pedido a las {time}
+Shop project|Proyecto de taller
+Steps|Pasos
+Project steps|Pasos del proyecto
+{a} of {b} steps done|{a} de {b} pasos terminados
+Add your first step below.|Añade tu primer paso abajo.
+Step added|Paso añadido
+New step|Nuevo paso
+Add a step|Añade un paso
+Add step|Añadir paso
+Skills signed off|Habilidades aprobadas
+Signed off|Aprobada
+Not yet|Aún no
+Only your shop teacher can sign off a skill.|Solo tu maestro de taller puede aprobar una habilidad.
+Your program hasn’t added its skills yet.|Tu programa aún no ha añadido sus habilidades.
+Ask to meet|Pedir una cita
+Only your counselor sees your reason.|Solo tu consejero ve el motivo.
+Your appointments|Tus citas
+No appointments yet.|Aún no hay citas.
+Your counselor will pick a time.|Tu consejero elegirá la hora.
+If you need help right now, don’t wait for an appointment. Tell any adult at school, or call or text 988 any time.|Si necesitas ayuda ahora mismo, no esperes una cita. Habla con cualquier adulto de la escuela, o llama o envía un mensaje de texto al 988 a cualquier hora.
+Messages from staff to groups you’re in.|Mensajes del personal para tus grupos.
+Your groups|Tus grupos
+You aren’t in any groups yet.|Aún no estás en ningún grupo.
+{n} item to do|{n} pendiente
+{n} items to do|{n} pendientes
+Where are you going?|¿A dónde vas?
+Note for your teacher (optional)|Nota para tu maestro (opcional)
+You never have to explain a restroom trip.|Nunca tienes que explicar una ida al baño.
+Ask for pass|Pedir pase
+What are you working on today?|¿En qué trabajas hoy?
+What’s your next step?|¿Cuál es tu próximo paso?
+Who are you visiting?|¿A quién vas a visitar?
+What will you work on?|¿En qué vas a trabajar?
+What is it about?|¿De qué se trata?
+Send request|Enviar solicitud
+Asked at the kiosk at {time}|Lo pidió en el quiosco a las {time}
+Pass denied|Pase negado
+Deny|Negar
+Pass approved|Pase aprobado
+Approve|Aprobar
+{place}, left at {time}|{place}, salió a las {time}
+Back|Regresó
+No note added.|Sin nota.
+Marked done|Marcada como lista
+Returned for changes|Devuelta para cambios
+Cancel|Cancelar
+Return for changes|Devolver para cambios
+Write a pass|Escribir un pase
+Pass started|Pase iniciado
+New assignment|Nueva tarea
+Assigned to {cls}|Asignada a {cls}
+{cls}, room {room}|{cls}, salón {room}
+No class right now|No hay clase ahora
+Pass requests|Solicitudes de pase
+No one is waiting for a pass.|Nadie espera un pase.
+Intervisory requests|Solicitudes de Intervisory
+Ready to review|Para revisar
+You’re caught up on reviews.|No tiene nada por revisar.
+May need a check-in|Puede necesitar una conversación
+Two or more late, or no check-in in 3 school days|Dos o más atrasadas, o sin registro en 3 días de clase
+No one stands out right now.|Nadie destaca por ahora.
+Last check-in {day}|Último registro: {day}
+No check-ins yet|Aún sin registros
+Out of your room|Fuera de su salón
+Everyone is in the room.|Todos están en el salón.
+Not checked in|Sin registrarse
+Everyone has checked in.|Todos se han registrado.
+Class board|Tablero de clase
+You don’t have any classes yet.|Aún no tiene clases.
+Select a student to see their work, passes, and skills.|Elija un estudiante para ver sus tareas, pases y habilidades.
+Class|Clase
+Working on|Trabajando en
+Next step|Próximo paso
+Open work|Pendientes
+No check-in|Sin registro
+Grade {g}, {n} passes counted today|Grado {g}, {n} pases hoy
+No check-in yet today.|Aún no se ha registrado hoy.
+Work in your classes|Tareas en sus clases
+Skills|Habilidades
+Skill signed off|Habilidad aprobada
+Sign-off removed|Aprobación retirada
+Assignments|Tareas
+Schoology stays the official gradebook.|Schoology sigue siendo el registro oficial de calificaciones.
+All assignments|Todas las tareas
+No assignments yet.|Aún no hay tareas.
+No students in this class.|No hay estudiantes en esta clase.
+{a} of {b} turned in|{a} de {b} entregadas
+from {name}|desde {name}
+A student this person is kept apart from is already coming.|Ya viene un estudiante del que esta persona debe estar separada.
+Intervisory pass denied|Pase de Intervisory negado
+Intervisory pass approved|Pase de Intervisory aprobado
+{name} arrived|{name} llegó
+Mark arrived|Marcar llegada
+Arrived|Llegó
+On the way|En camino
+Approved|Aprobado
+Approve requests, or write a pass yourself.|Apruebe solicitudes o escriba un pase.
+Waiting for you|Esperan su respuesta
+Out now|Fuera ahora
+Intervisory visits to you|Visitas de Intervisory a usted
+No one has asked to visit you on Wednesday.|Nadie ha pedido visitarle el miércoles.
+Leaving your room for Intervisory|Salen de su salón para Intervisory
+Going to {name}, room {room}, {day} at 2:20 PM|Va con {name}, salón {room}, {day}, 2:20 PM
+No finished passes yet.|Aún no hay pases terminados.
+Messages with families about students in your classes.|Mensajes con familias sobre los estudiantes de sus clases.
+{a} about {b}|{a} sobre {b}
+Setting saved|Ajuste guardado
+Classroom settings|Ajustes del salón
+These apply only to your classes and your room.|Se aplican solo a sus clases y a su salón.
+Approve passes automatically|Aprobar pases automáticamente
+Student’s device|Dispositivo del estudiante
+Kiosk|Quiosco
+Checked passes start right away. School limits, keep-apart pairs, and pass holds still apply.|Los pases marcados empiezan de inmediato. Los límites de la escuela, las parejas separadas y las pausas siguen vigentes.
+Class stream|Novedades de la clase
+Door kiosk|Quiosco de la puerta
+{n} late item|{n} tarea atrasada
+{n} late items|{n} tareas atrasadas
+Feedback|Comentarios
+Start pass|Iniciar pase
+Instructions|Instrucciones
+Due date|Fecha de entrega
+Reuse assignments from other teachers in your program.|Reutilizar tareas de otros maestros de su programa.
+Assign|Asignar
+Students will sign in at the kiosk with their ID card or a 4-digit PIN instead of only their email.|Los estudiantes entrarán al quiosco con su credencial o un PIN de 4 dígitos en lugar de solo su correo.
+Coming soon!|¡Próximamente!
+Late, {s}|Atrasada, {s}
+You have used all {n} passes for today. Ask your teacher if it’s urgent.|Ya usaste tus {n} pases de hoy. Habla con tu maestro si es urgente.
+Daily limit of {n} reached.|Se alcanzó el límite diario de {n}.
+Something went wrong. Try again.|Algo salió mal. Inténtalo de nuevo.
+Waiting for {name}|Esperando a {name}
+Asked at {time}. Stay in class until it’s approved.|Pedido a las {time}. Quédate en clase hasta que lo aprueben.
+not started|sin empezar
+{student}, from {teacher}|{student}, desde {teacher}
+Left at {time}.|Saliste a las {time}.
+clock stopped|reloj detenido
+out of class|fuera de clase
+Period {n}|Período {n}
+{n} minute left|Queda {n} minuto
+{n} minutes left|Quedan {n} minutos
+Restroom|Baño
+Nurse|Enfermería
+Main office|Oficina principal
+Library|Biblioteca
+Tool room|Cuarto de herramientas
+Not started|Sin empezar
+Working|En progreso
+Paused|En pausa
+Submitted|Entregada
+Class schedule|Horario de clases
+College or career plans|Planes de universidad o carrera
+Grades and classes|Calificaciones y clases
+Something personal|Algo personal
+Monday|Lunes
+Tuesday|Martes
+Wednesday|Miércoles
+Thursday|Jueves
+Friday|Viernes
+Regular|Regular
+Spartan Intervisory|Spartan Intervisory
+Early Dismissal|Salida temprana
+Two-Hour Delay|Retraso de dos horas
+Virtual Learning Day|Día de aprendizaje virtual
+Modified Virtual Learning Day|Día virtual modificado
+Pep Rally|Pep Rally
+Two-Hour Delay and Pep Rally|Retraso de dos horas y Pep Rally
+Adjusted Lunches|Almuerzos ajustados
+Office hours|Horas de consulta
+Lunch|Almuerzo
+Assistant principal|Subdirectora
+Systems administrator|Administrador de sistemas
+Own device|Dispositivo propio
+Teachers|Maestros
+Counselors|Consejeros
+Parents|Padres
+Passes are on hold for the whole school right now.|Los pases están en pausa en toda la escuela ahora.
+Passes are on hold school-wide.|Los pases están en pausa en toda la escuela.
+You already have a pass.|Ya tienes un pase.
+This student is already out on a pass.|Este estudiante ya está fuera con un pase.
+That place is full right now. Try again in a few minutes.|Ese lugar está lleno ahora. Inténtalo en unos minutos.
+That place is at its limit.|Ese lugar llegó a su límite.
+That pass isn’t available right now. Talk to your teacher.|Ese pase no está disponible ahora. Habla con tu maestro.
+A student this person is kept apart from is out now.|Un estudiante del que esta persona debe estar separada está fuera ahora.
+You can ask for a pass during class.|Puedes pedir un pase durante la clase.
+This student has no class scheduled right now.|Este estudiante no tiene clase ahora.
+That email isn’t on this class’s list right now. Check the spelling or ask your teacher.|Ese correo no está en la lista de esta clase ahora. Revisa cómo lo escribiste o pregunta a tu maestro.
+That’s already your Intervisory teacher.|Ese ya es tu maestro de Intervisory.
+You already have an Intervisory pass for that day.|Ya tienes un pase de Intervisory para ese día.
+This activity is full or closed.|Esta actividad está llena o cerrada.
+You can’t do that.|No puedes hacer eso.
+SchoolOS never tracks where you are. A pass only records where you said you were going.|SchoolOS nunca rastrea dónde está. Un pase solo guarda a dónde dijo que iba.
+No one is ever asked why they need the restroom.|Nunca se le pregunta a nadie por qué necesita ir al baño.
+Parents never see pass records.|Los padres nunca ven los registros de pases.
+Only your counselor sees why you asked to meet.|Solo su consejero ve por qué pidió una cita.
+Your daily check-ins are for your teachers only. Parents see whether you checked in, not what you wrote.|Sus registros diarios son solo para sus maestros. Los padres ven si se registró, no lo que escribió.
+Own classes and schoolwork|Clases y tareas
+Own|Lo propio
+Own classes|Sus clases
+Own students|Sus estudiantes
+No|No
+Yes|Sí
+Own children|Sus hijos
+View|Ver
+Daily check-in details|Detalles del registro diario
+Yes or no only|Solo sí o no
+Approve passes|Aprobar pases
+Own room|Su salón
+Call students down|Llamar estudiantes
+End any pass|Terminar cualquier pase
+See pass history|Ver historial de pases
+Own passes|Sus pases
+Whole school|Toda la escuela
+Approve Intervisory passes|Aprobar pases de Intervisory
+Visits to them|Visitas a ellos
+Change pass rules and bell schedule|Cambiar reglas de pases y horario
+Comment on class posts|Comentar publicaciones
+If the teacher allows it|Si el maestro lo permite
+Class stream only|Solo novedades de clase
+Post announcements|Publicar anuncios
+Message groups|Escribir a grupos
+Counselor appointment reasons|Motivos de citas con el consejero
+Manage accounts and guardian links|Administrar cuentas y vínculos familiares
+Students, grades, and programs|Estudiantes, grados y programas
+Skyward to SchoolOS|De Skyward a SchoolOS
+Class rosters and schedules|Listas de clase y horarios
+Teachers and counselors|Maestros y consejeros
+Guardians and custody limits|Tutores y límites de custodia
+Attendance|Asistencia
+Stays in Skyward|Se queda en Skyward
+Final grades and transcripts|Calificaciones finales y expedientes
+State reporting|Informes al estado
+Passes, check-ins, and activities|Pases, registros y actividades
+Stays in SchoolOS|Se queda en SchoolOS
+Status|Estado
+Link or note for your teacher|Enlace o nota para tu maestro
+Good morning, {name}|Buenos días, {name}
+Good afternoon, {name}|Buenas tardes, {name}
+Graduating class|Año de graduación
+Made by staff|Creados por el personal
+Students can comment on posts|Los estudiantes pueden comentar
+Everyone in the class sees these comments. You can delete any of them.|Toda la clase ve estos comentarios. Usted puede eliminar cualquiera.
+Students can post to the stream|Los estudiantes pueden publicar
+Off means only you can start a post.|Si está apagado, solo usted puede publicar.
+Kiosk is on for my room|El quiosco está encendido en mi salón
+Students sign in with their email to ask for a pass or check back in.|Los estudiantes entran con su correo para pedir un pase o registrar su regreso.
+Blocked|Bloqueado
+Verified|Verificado
