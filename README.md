@@ -20,6 +20,12 @@ people. Nothing real is connected yet. Features that need a connection show **Co
 | Pass history, CSV export, privacy page, English and Spanish | Email and phone notifications, daily digest, muting |
 | | File uploads, kiosk ID card or PIN, shared assignment library |
 
+## Where it's hosted
+
+Every push to `main` builds the app and publishes it to GitHub Pages
+(`.github/workflows/deploy.yml`). The repo is public, so never commit keys, passwords,
+`.env` files, or real student information.
+
 ## Run it
 
 ```
