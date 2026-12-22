@@ -7,7 +7,7 @@ import { getClockOffset, setClockOffset } from '../lib/time'
 // with sample people. Live mode (Supabase) replaces this file; see README.
 
 export const LIVE = Boolean(import.meta.env.VITE_SUPABASE_URL && import.meta.env.VITE_SUPABASE_ANON_KEY)
-const KEY = 'schoolos-preview-v1'
+const KEY = 'schoolos-preview-v2' // bump when the sample people change
 
 interface Session { me: Id | null; kioskStudent?: Id | null }
 interface Saved { db: DB; session: Session; offset: number }
